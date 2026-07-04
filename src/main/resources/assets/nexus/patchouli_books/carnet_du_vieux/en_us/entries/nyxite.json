@@ -1,0 +1,17 @@
+{
+  "name": "Le minerai de Nyxite",
+  "icon": "nexus:nyxite",
+  "category": "nexus:artefacts",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "La pierre de nuit",
+      "text": "Loin sous terre, paraît qu'on trouve une roche qui luit dans le noir. La Nyxite. Bleue-violette, comme un bout de ciel d'hiver tombé dans la pierre.$(br2)Rarissime. J'connais des mineurs qui ont creusé toute leur vie sans en voir un seul morceau."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "À quoi ça sert ? Alors là... mystère. Y en a qui jurent que ça a un rapport avec l'Astréon. D'autres disent que non, que c'est juste joli.$(br2)Moi j'penche pour le 'on sait pas encore'. Garde-en quelques-uns, gamin. On sait jamais."
+    }
+  ]
+}

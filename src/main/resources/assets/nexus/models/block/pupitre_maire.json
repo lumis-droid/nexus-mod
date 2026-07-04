@@ -1,0 +1,102 @@
+{
+  "credit": "Pupitre du maire NEXUS",
+  "textures": {
+    "particle": "nexus:block/pupitre_bois",
+    "bois": "nexus:block/pupitre_bois",
+    "top": "nexus:block/pupitre_top",
+    "or": "nexus:block/pupitre_or",
+    "front": "nexus:block/pupitre_front"
+  },
+  "elements": [
+    {
+      "name": "socle",
+      "from": [3, 0, 3], "to": [13, 2, 13],
+      "faces": {
+        "north": { "uv": [3, 14, 13, 16], "texture": "#bois" },
+        "south": { "uv": [3, 14, 13, 16], "texture": "#bois" },
+        "east":  { "uv": [3, 14, 13, 16], "texture": "#bois" },
+        "west":  { "uv": [3, 14, 13, 16], "texture": "#bois" },
+        "up":    { "uv": [3, 3, 13, 13], "texture": "#bois" },
+        "down":  { "uv": [3, 3, 13, 13], "texture": "#bois" }
+      }
+    },
+    {
+      "name": "plinthe dorée",
+      "from": [4.5, 2, 4.5], "to": [11.5, 3, 11.5],
+      "faces": {
+        "north": { "uv": [4.5, 12, 11.5, 13], "texture": "#or" },
+        "south": { "uv": [4.5, 12, 11.5, 13], "texture": "#or" },
+        "east":  { "uv": [4.5, 12, 11.5, 13], "texture": "#or" },
+        "west":  { "uv": [4.5, 12, 11.5, 13], "texture": "#or" },
+        "up":    { "uv": [4.5, 4.5, 11.5, 11.5], "texture": "#or" }
+      }
+    },
+    {
+      "name": "fût",
+      "from": [6.5, 3, 6.5], "to": [9.5, 10, 9.5],
+      "faces": {
+        "north": { "uv": [6.5, 4, 9.5, 11], "texture": "#bois" },
+        "south": { "uv": [6.5, 4, 9.5, 11], "texture": "#bois" },
+        "east":  { "uv": [6.5, 4, 9.5, 11], "texture": "#bois" },
+        "west":  { "uv": [6.5, 4, 9.5, 11], "texture": "#bois" }
+      }
+    },
+    {
+      "name": "collerette",
+      "from": [6, 6, 6], "to": [10, 7, 10],
+      "faces": {
+        "north": { "uv": [6, 6, 10, 7], "texture": "#or" },
+        "south": { "uv": [6, 6, 10, 7], "texture": "#or" },
+        "east":  { "uv": [6, 6, 10, 7], "texture": "#or" },
+        "west":  { "uv": [6, 6, 10, 7], "texture": "#or" },
+        "up":    { "uv": [6, 6, 10, 10], "texture": "#or" },
+        "down":  { "uv": [6, 6, 10, 10], "texture": "#or" }
+      }
+    },
+    {
+      "name": "sceau avant",
+      "from": [5.75, 3.2, 9.5], "to": [10.25, 7.8, 9.8],
+      "faces": {
+        "south": { "uv": [0, 0, 16, 16], "texture": "#front" },
+        "north": { "uv": [5.75, 8, 10.25, 12.8], "texture": "#bois" },
+        "east":  { "uv": [0, 8, 0.5, 12.8], "texture": "#bois" },
+        "west":  { "uv": [0, 8, 0.5, 12.8], "texture": "#bois" },
+        "up":    { "uv": [5.75, 0, 10.25, 0.5], "texture": "#bois" },
+        "down":  { "uv": [5.75, 0, 10.25, 0.5], "texture": "#bois" }
+      }
+    },
+    {
+      "name": "plateau incliné",
+      "from": [2, 10, 2.5], "to": [14, 11.5, 13.5],
+      "rotation": { "origin": [8, 10.75, 8], "axis": "x", "angle": -22.5 },
+      "faces": {
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "down":  { "uv": [2, 2.5, 14, 13.5], "texture": "#bois" },
+        "north": { "uv": [2, 0, 14, 1.5], "texture": "#bois" },
+        "south": { "uv": [2, 0, 14, 1.5], "texture": "#bois" },
+        "east":  { "uv": [2.5, 0, 13.5, 1.5], "texture": "#bois" },
+        "west":  { "uv": [2.5, 0, 13.5, 1.5], "texture": "#bois" }
+      }
+    },
+    {
+      "name": "butée du parchemin",
+      "from": [2, 11.5, 12.2], "to": [14, 12.5, 13.5],
+      "rotation": { "origin": [8, 10.75, 8], "axis": "x", "angle": -22.5 },
+      "faces": {
+        "up":    { "uv": [2, 0, 14, 1.3], "texture": "#or" },
+        "north": { "uv": [2, 1, 14, 2], "texture": "#or" },
+        "south": { "uv": [2, 1, 14, 2], "texture": "#or" },
+        "east":  { "uv": [0, 1, 1.3, 2], "texture": "#or" },
+        "west":  { "uv": [0, 1, 1.3, 2], "texture": "#or" }
+      }
+    }
+  ],
+  "display": {
+    "gui": { "rotation": [30, 225, 0], "translation": [0, -1, 0], "scale": [0.62, 0.62, 0.62] },
+    "ground": { "translation": [0, 3, 0], "scale": [0.4, 0.4, 0.4] },
+    "fixed": { "scale": [0.5, 0.5, 0.5] },
+    "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [0.375, 0.375, 0.375] },
+    "firstperson_righthand": { "rotation": [0, 45, 0], "scale": [0.4, 0.4, 0.4] },
+    "firstperson_lefthand": { "rotation": [0, 225, 0], "scale": [0.4, 0.4, 0.4] }
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "etape=0": {
+   "model": "nexus:block/table_crocs"
+  },
+  "etape=1": {
+   "model": "nexus:block/table_crocs_e1"
+  },
+  "etape=2": {
+   "model": "nexus:block/table_crocs_e2"
+  },
+  "etape=3": {
+   "model": "nexus:block/table_crocs_e3"
+  },
+  "etape=4": {
+   "model": "nexus:block/table_crocs_e4"
+  },
+  "etape=5": {
+   "model": "nexus:block/table_crocs_e5"
+  }
+ }
+}

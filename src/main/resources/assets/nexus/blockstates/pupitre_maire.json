@@ -1,0 +1,8 @@
+{
+ "variants": {
+  "facing=north": { "model": "nexus:block/pupitre_maire" },
+  "facing=east":  { "model": "nexus:block/pupitre_maire", "y": 90 },
+  "facing=south": { "model": "nexus:block/pupitre_maire", "y": 180 },
+  "facing=west":  { "model": "nexus:block/pupitre_maire", "y": 270 }
+ }
+}

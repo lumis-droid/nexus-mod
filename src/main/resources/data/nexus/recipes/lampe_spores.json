@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SVS",
+    "VLV",
+    "SVS"
+  ],
+  "key": {
+    "S": {
+      "item": "nexus:spore_lumineuse"
+    },
+    "V": {
+      "item": "minecraft:glass"
+    },
+    "L": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "item": "nexus:lampe_spores",
+    "count": 1
+  }
+}

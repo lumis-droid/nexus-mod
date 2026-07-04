@@ -1,0 +1,1 @@
+{ "variants": { "occupied=false": { "model": "nexus:block/bloc_pret_red" }, "occupied=true": { "model": "nexus:block/bloc_pret_green" } } }

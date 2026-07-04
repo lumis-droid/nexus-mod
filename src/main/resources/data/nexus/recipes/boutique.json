@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "WWW", "PGP", "PPP" ],
+  "key": { "W": { "tag": "minecraft:wool" }, "G": { "item": "minecraft:gold_ingot" }, "P": { "tag": "minecraft:planks" } },
+  "result": { "item": "nexus:boutique" }
+}

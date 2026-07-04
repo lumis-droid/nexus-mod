@@ -1,0 +1,12 @@
+{
+  "name": "L'Astréon",
+  "category": "nexus:labo",
+  "icon": "nexus:astreon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'$(astreon) est le cœur du monde — un fragment de toutes les réalités. Sa lumière tient le voile entre les mondes.$(br2)Entre de bonnes mains, il peut le déchirer... ou le recoudre."
+    }
+  ]
+}

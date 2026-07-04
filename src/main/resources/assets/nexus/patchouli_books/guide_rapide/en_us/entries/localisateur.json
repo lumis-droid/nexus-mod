@@ -1,0 +1,33 @@
+{
+  "name": "Le localisateur (Prisma)",
+  "icon": "nexus:prisma",
+  "category": "nexus:guide",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "But",
+      "text": "Le Prisma sert à fabriquer une boussole qui pointe vers un lieu connu du serveur. Voici comment faire, étape par étape."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Préparer",
+      "text": "1. Pose un §lStand du Prisma§r et mets un §lPrisma§r dessus.$(br)2. Place un §lchaudron rempli d'eau§r juste à côté."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Lancer le rituel",
+      "text": "3. Renomme un §lpapier§r (dans une enclume) avec le §lnom d'un lieu§r connu.$(br)4. Jette ce papier dans le chaudron.$(br)→ Le Prisma est consommé et un §llivre§r apparaît avec la liste des ingrédients."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Finir",
+      "text": "5. Jette dans le chaudron §ltous les ingrédients§r listés par le livre.$(br)6. Une §lboussole§r apparaît : elle pointe vers le lieu. Suis-la !"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "À savoir",
+      "text": "• Il faut §lun Prisma par localisation§r (il est consommé).$(br)• Les ingrédients sont rares et en grande quantité : c'est fait pour que §ltout le monde participe§r.$(br)• La Nyxite fait partie des ingrédients (voir page suivante)."
+    }
+  ]
+}

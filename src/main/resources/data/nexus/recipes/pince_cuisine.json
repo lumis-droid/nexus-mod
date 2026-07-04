@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "I I", " S ", " B " ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:stick" },
+    "B": { "item": "minecraft:bowl" }
+  },
+  "result": { "item": "nexus:pince_cuisine", "count": 1 }
+}

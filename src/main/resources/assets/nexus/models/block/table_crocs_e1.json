@@ -1,0 +1,811 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "nexus:block/table_crocs_side",
+  "top": "nexus:block/table_crocs_top",
+  "side": "nexus:block/table_crocs_side",
+  "props": "nexus:block/table_crocs_props"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    10,
+    0
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "up": {
+     "texture": "#top",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#side",
+     "uv": [
+      0,
+      12,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    3,
+    10,
+    3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "down": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    13,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    10,
+    3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "down": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    13
+   ],
+   "to": [
+    3,
+    10,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "down": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    13,
+    0,
+    13
+   ],
+   "to": [
+    15,
+    10,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      14
+     ]
+    },
+    "down": {
+     "texture": "#side",
+     "uv": [
+      12,
+      4,
+      14,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "planche a decouper (bois pale)",
+   "from": [
+    2,
+    14,
+    2
+   ],
+   "to": [
+    9,
+    15,
+    8
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      0,
+      0,
+      7,
+      6
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      0,
+      5,
+      7,
+      6
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      0,
+      5,
+      7,
+      6
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      0,
+      5,
+      6,
+      6
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      0,
+      5,
+      6,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "couteau : lame + manche, pose sur la planche",
+   "from": [
+    3,
+    15,
+    4.5
+   ],
+   "to": [
+    7,
+    15.7,
+    5.5
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      8,
+      0,
+      12,
+      1
+     ]
+    },
+    "down": {
+     "texture": "#props",
+     "uv": [
+      8,
+      0,
+      12,
+      1
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      8,
+      0,
+      12,
+      1
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      8,
+      0,
+      12,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    15,
+    4.6
+   ],
+   "to": [
+    9,
+    15.7,
+    5.4
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      14,
+      1
+     ]
+    },
+    "down": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      14,
+      1
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      14,
+      1
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      14,
+      1
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "bol de pilage (interieur creux sombre)",
+   "from": [
+    10.5,
+    14,
+    10.5
+   ],
+   "to": [
+    14.5,
+    16.5,
+    14.5
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      5,
+      7,
+      9,
+      11
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      0,
+      7,
+      4,
+      9
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      0,
+      7,
+      4,
+      9
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      0,
+      7,
+      4,
+      9
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      0,
+      7,
+      4,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "pilon qui depasse du bol",
+   "from": [
+    11.9,
+    15.5,
+    11.9
+   ],
+   "to": [
+    12.9,
+    19.5,
+    12.9
+   ],
+   "rotation": {
+    "origin": [
+     12.4,
+     16,
+     12.4
+    ],
+    "axis": "x",
+    "angle": 22.5
+   },
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      13,
+      2,
+      14,
+      3
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      13,
+      2,
+      14,
+      6
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      13,
+      2,
+      14,
+      6
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      13,
+      2,
+      14,
+      6
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      13,
+      2,
+      14,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "moule a croquettes (plaque etain, 6 alveoles)",
+   "from": [
+    10,
+    14,
+    3
+   ],
+   "to": [
+    15,
+    15,
+    7
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      0,
+      11,
+      5,
+      15
+     ]
+    },
+    "down": {
+     "texture": "#props",
+     "uv": [
+      6,
+      12,
+      11,
+      13
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      6,
+      12,
+      11,
+      13
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      6,
+      12,
+      11,
+      13
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      6,
+      12,
+      10,
+      13
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      6,
+      12,
+      10,
+      13
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "sac d'herbe a crocs",
+   "from": [
+    2,
+    14,
+    11
+   ],
+   "to": [
+    6,
+    18,
+    15
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      11,
+      5,
+      15,
+      9
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      11,
+      10,
+      15,
+      14
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      11,
+      10,
+      15,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      11,
+      10,
+      15,
+      14
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      11,
+      10,
+      15,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    15,
+    3.5
+   ],
+   "to": [
+    8,
+    16.2,
+    6.5
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      8,
+      2,
+      12,
+      6
+     ]
+    },
+    "down": {
+     "texture": "#props",
+     "uv": [
+      8,
+      2,
+      12,
+      6
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      8,
+      2,
+      12,
+      6
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      8,
+      2,
+      12,
+      6
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      8,
+      2,
+      12,
+      6
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      8,
+      2,
+      12,
+      6
+     ]
+    }
+   }
+  }
+ ]
+}

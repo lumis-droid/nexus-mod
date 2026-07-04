@@ -1,0 +1,17 @@
+{
+  "name": "Les marchands ambulants",
+  "icon": "minecraft:emerald",
+  "category": "nexus:babioles",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "De drôles de vendeurs",
+      "text": "De temps en temps, un marchand s'installe dans une petite échoppe. Pas un villageois ordinaire, non. Celui-là a des marchandises... particulières.$(br2)Faut un genre de 'coeur' pour les faire apparaître, à ce qu'on raconte. Un objet que seuls les patrons savent fabriquer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Approche-toi, fais-lui un signe, et regarde ce qu'il propose. Des fois c'est de l'arnaque. Des fois c'est l'affaire du siècle.$(br2)Moi j'lui achète surtout pour la compagnie. À mon âge, on cause avec qui veut bien."
+    }
+  ]
+}

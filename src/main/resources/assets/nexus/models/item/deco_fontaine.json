@@ -1,0 +1,7 @@
+{ "parent":"block/block",
+  "textures":{"s":"minecraft:block/stone_bricks","e":"nexus:block/vivarium_bassin","particle":"minecraft:block/stone_bricks"},
+  "elements":[
+   {"from":[2,0,2],"to":[14,3,14],"faces":{"up":{"texture":"#e"},"north":{"texture":"#s"},"south":{"texture":"#s"},"east":{"texture":"#s"},"west":{"texture":"#s"}}},
+   {"from":[6.5,3,6.5],"to":[9.5,9,9.5],"faces":{"north":{"texture":"#s"},"south":{"texture":"#s"},"east":{"texture":"#s"},"west":{"texture":"#s"}}},
+   {"from":[4,9,4],"to":[12,11,12],"faces":{"up":{"texture":"#e"},"down":{"texture":"#s"},"north":{"texture":"#s"},"south":{"texture":"#s"},"east":{"texture":"#s"},"west":{"texture":"#s"}}}
+  ]}

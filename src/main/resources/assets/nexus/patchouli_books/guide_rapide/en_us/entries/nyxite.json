@@ -1,0 +1,23 @@
+{
+  "name": "La Nyxite",
+  "icon": "nexus:nyxite",
+  "category": "nexus:guide",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "C'est quoi ?",
+      "text": "La §lNyxite§r est un minerai rare, bleu-violet, qui brille dans le noir. On la trouve §ltrès profond sous terre§r, et elle est §ltrès rare§r."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "La récupérer",
+      "text": "Mine le minerai avec une §lpioche en fer§r (ou mieux). Ça te donne de la §lNyxite§r (une gemme)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "À quoi ça sert",
+      "text": "C'est un §lingrédient de rituel§r : il en faut notamment pour le §llocalisateur du Prisma§r. Garde-en toujours quelques-unes en réserve."
+    }
+  ]
+}

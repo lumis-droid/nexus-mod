@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "nexus:block/vivarium_top",
+    "bottom": "minecraft:block/oak_planks",
+    "side": "nexus:block/vivarium_side",
+    "particle": "nexus:block/vivarium_side"
+  }
+}

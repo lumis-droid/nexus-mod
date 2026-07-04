@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "nexus:essence_purifiante" },
+    { "item": "nexus:essence_purifiante" },
+    { "item": "nexus:essence_purifiante" },
+    { "item": "minecraft:glass_bottle" },
+    { "item": "minecraft:glowstone_dust" }
+  ],
+  "result": { "item": "nexus:serum_purification" }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Guide rapide NEXUS",
+  "landing_text": "Petit guide direct : comment utiliser le localisateur du Prisma, et c'est quoi la Nyxite. Pas de blabla.",
+  "icon": "nexus:prisma",
+  "version": "1",
+  "show_progress": false,
+  "use_resource_pack": true
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:poppy" }, { "item": "minecraft:dandelion" },
+    { "item": "minecraft:grass" },
+    { "item": "nexus:gelee_microp" }
+  ],
+  "result": { "item": "nexus:kit_fleuri", "count": 2 }
+}

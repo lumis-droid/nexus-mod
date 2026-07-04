@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "open=false": { "model": "nexus:block/caisse_closed" },
+    "open=true":  { "model": "nexus:block/caisse_open" }
+  }
+}

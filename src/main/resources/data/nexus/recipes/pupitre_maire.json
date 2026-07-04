@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "GBG", "PPP", " P " ],
+  "key": { "G": { "item": "minecraft:gold_ingot" }, "B": { "item": "minecraft:book" }, "P": { "tag": "minecraft:planks" } },
+  "result": { "item": "nexus:pupitre_maire" }
+}

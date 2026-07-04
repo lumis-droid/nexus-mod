@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "PPP", "IGI", "PPP" ],
+  "key": { "P": { "tag": "minecraft:planks" }, "I": { "item": "minecraft:iron_ingot" }, "G": { "item": "nexus:gelee_microp" } },
+  "result": { "item": "nexus:emballeur_microps" }
+}

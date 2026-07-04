@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " I ",
+    "SSS"
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:stone" }
+  },
+  "result": { "item": "nexus:stand_prisma", "count": 1 }
+}

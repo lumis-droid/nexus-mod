@@ -1,0 +1,17 @@
+{
+  "name": "Les coffres mystères",
+  "icon": "minecraft:chest",
+  "category": "nexus:babioles",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Une surprise dedans",
+      "text": "Parfois on tombe sur ces petites boîtes scellées. On sait jamais ce qu'y a dedans avant de l'ouvrir.$(br2)Un clic, une lumière, un petit bruit... et des trésors qui en sortent. Ou des bricoles. Ça dépend de la chance, j'imagine."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "On dit que les patrons du coin peuvent en préparer eux-mêmes, avec ce qu'ils veulent dedans. Moi j'pose pas de questions. J'ouvre, et je suis content - ou déçu. C'est ça, le jeu."
+    }
+  ]
+}

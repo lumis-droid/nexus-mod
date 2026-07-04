@@ -1,0 +1,1 @@
+{ "parent":"block/block","textures":{"t":"minecraft:block/gravel","particle":"minecraft:block/gravel"},"elements":[{"from":[1,0,1],"to":[15,1,15],"faces":{"up":{"texture":"#t"},"down":{"texture":"#t"},"north":{"texture":"#t"},"south":{"texture":"#t"},"east":{"texture":"#t"},"west":{"texture":"#t"}}}]}

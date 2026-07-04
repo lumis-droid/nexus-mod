@@ -1,0 +1,9 @@
+{ "parent":"block/block",
+  "textures":{"s":"minecraft:block/stone","m":"minecraft:block/mossy_cobblestone","particle":"minecraft:block/stone"},
+  "elements":[
+   {"from":[3,0,4],"to":[13,6,13],"faces":{"up":{"texture":"#s"},"north":{"texture":"#s"},"south":{"texture":"#s"},"east":{"texture":"#s"},"west":{"texture":"#s"}}},
+   {"from":[5,6,6],"to":[11,9,12],"faces":{"up":{"texture":"#s"},"north":{"texture":"#s"},"south":{"texture":"#s"},"east":{"texture":"#s"},"west":{"texture":"#s"}}},
+   {"from":[2,0,8],"to":[5,3,12],"faces":{"up":{"texture":"#m"},"north":{"texture":"#m"},"south":{"texture":"#m"},"east":{"texture":"#m"},"west":{"texture":"#m"}}},
+   {"from":[10,0,2],"to":[14,2,5],"faces":{"up":{"texture":"#m"},"north":{"texture":"#m"},"south":{"texture":"#m"},"east":{"texture":"#m"},"west":{"texture":"#m"}}},
+   {"from":[5,9,7],"to":[8,10,10],"faces":{"up":{"texture":"#m"},"north":{"texture":"#m"},"south":{"texture":"#m"},"east":{"texture":"#m"},"west":{"texture":"#m"}}}
+  ]}

@@ -1,0 +1,12 @@
+{
+  "name": "—",
+  "category": "nexus:observation",
+  "icon": "minecraft:soul_lantern",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La traction est trop forte. Je m'accroche à la table mais le sol n'existe plus, de ce côté.$(br2)Le Nexus ne déchire pas le voile... il $(l)aspire$() ce qui s'en approche.$(br2)$(o)Il m'asp—$()"
+    }
+  ]
+}

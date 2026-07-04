@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "BBB", "BFB", "BBB" ],
+  "key": {
+    "B": { "item": "minecraft:bricks" },
+    "F": { "item": "minecraft:furnace" }
+  },
+  "result": { "item": "nexus:four_crocs", "count": 1 }
+}

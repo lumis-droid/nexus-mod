@@ -1,0 +1,12 @@
+{
+  "name": "L'éveil",
+  "category": "nexus:observation",
+  "icon": "minecraft:amethyst_shard",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Jour 1. Les instruments s'affolent près du Totem. L'$(astreon) pulse... seul. Sans que personne ne le touche.$(br2)Jour 3. L'air vibre. Une lueur sourd de la fracture. Ce n'est pas un reflet.$(br)$(o)Ça respire.$()"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "multipart": [
+    { "when": { "floor": "0" }, "apply": { "model": "nexus:block/vivarium_frame" } },
+    { "when": { "floor": "1" }, "apply": { "model": "nexus:block/vivarium_floor_sable" } },
+    { "when": { "floor": "2" }, "apply": { "model": "nexus:block/vivarium_floor_bassin" } },
+    { "when": { "floor": "3" }, "apply": { "model": "nexus:block/vivarium_floor_copeaux" } },
+    { "when": { "floor": "4" }, "apply": { "model": "nexus:block/vivarium_floor_fleuri" } },
+    { "when": { "north": "false" }, "apply": { "model": "nexus:block/vivarium_wall" } },
+    { "when": { "east": "false" },  "apply": { "model": "nexus:block/vivarium_wall", "y": 90 } },
+    { "when": { "south": "false" }, "apply": { "model": "nexus:block/vivarium_wall", "y": 180 } },
+    { "when": { "west": "false" },  "apply": { "model": "nexus:block/vivarium_wall", "y": 270 } }
+  ]
+}

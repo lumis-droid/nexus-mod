@@ -1,0 +1,10 @@
+{ "parent":"block/block",
+  "textures":{"t":"minecraft:block/oak_log","l":"minecraft:block/azalea_leaves","particle":"minecraft:block/oak_log"},
+  "elements":[
+   {"from":[6.5,0,6.5],"to":[9.5,7,9.5],"faces":{"north":{"texture":"#t"},"south":{"texture":"#t"},"east":{"texture":"#t"},"west":{"texture":"#t"}}},
+   {"from":[9,3,8],"to":[12,5,10],"faces":{"up":{"texture":"#t"},"north":{"texture":"#t"},"south":{"texture":"#t"},"east":{"texture":"#t"},"west":{"texture":"#t"},"down":{"texture":"#t"}}},
+   {"from":[2,6,2],"to":[14,11,14],"faces":{"up":{"texture":"#l"},"down":{"texture":"#l"},"north":{"texture":"#l"},"south":{"texture":"#l"},"east":{"texture":"#l"},"west":{"texture":"#l"}}},
+   {"from":[4,11,4],"to":[12,14,12],"faces":{"up":{"texture":"#l"},"north":{"texture":"#l"},"south":{"texture":"#l"},"east":{"texture":"#l"},"west":{"texture":"#l"}}},
+   {"from":[6,14,6],"to":[10,16,10],"faces":{"up":{"texture":"#l"},"north":{"texture":"#l"},"south":{"texture":"#l"},"east":{"texture":"#l"},"west":{"texture":"#l"}}},
+   {"from":[11,9,3],"to":[14,12,6],"faces":{"up":{"texture":"#l"},"north":{"texture":"#l"},"south":{"texture":"#l"},"east":{"texture":"#l"},"west":{"texture":"#l"},"down":{"texture":"#l"}}}
+  ]}

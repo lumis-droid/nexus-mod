@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "nexus:nyxite_ore",
+    "nexus:ardent_ore",
+    "nexus:reservoir_lave",
+    "nexus:fondeur_ardent",
+    "nexus:porte_motif"
+  ]
+}

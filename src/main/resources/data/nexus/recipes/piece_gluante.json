@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "nexus:gelee_microp" }, { "item": "nexus:gelee_microp" },
+    { "item": "nexus:gelee_microp" }, { "item": "nexus:gelee_microp" },
+    { "item": "nexus:spore_lumineuse" }
+  ],
+  "result": { "item": "nexus:piece_gluante", "count": 2 }
+}

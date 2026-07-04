@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "SAS", "SES", "SSS" ],
+  "key": { "S": { "item": "minecraft:stone_bricks" }, "A": { "item": "minecraft:amethyst_shard" },
+           "E": { "item": "minecraft:ender_pearl" } },
+  "result": { "item": "nexus:portail_microps" }
+}

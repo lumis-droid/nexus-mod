@@ -1,0 +1,10 @@
+{ "parent":"block/block",
+  "textures":{"m":"nexus:block/lampe_spores","g":"nexus:block/pot_glass","w":"minecraft:block/dark_oak_planks","particle":"nexus:block/lampe_spores"},
+  "elements":[
+   {"from":[5,0,5],"to":[11,2,11],"faces":{"up":{"texture":"#w"},"north":{"texture":"#w"},"south":{"texture":"#w"},"east":{"texture":"#w"},"west":{"texture":"#w"}}},
+   {"from":[7,2,7],"to":[9,9,9],"faces":{"north":{"texture":"#w"},"south":{"texture":"#w"},"east":{"texture":"#w"},"west":{"texture":"#w"}}},
+   {"from":[4,9,4],"to":[12,15,12],"faces":{"up":{"texture":"#g"},"down":{"texture":"#g"},"north":{"texture":"#g"},"south":{"texture":"#g"},"east":{"texture":"#g"},"west":{"texture":"#g"}}},
+   {"from":[5,10,5],"to":[11,14,11],"faces":{"up":{"uv":[4,4,11,11],"texture":"#m"},"north":{"uv":[4,4,11,10],"texture":"#m"},"south":{"uv":[4,4,11,10],"texture":"#m"},"east":{"uv":[4,4,11,10],"texture":"#m"},"west":{"uv":[4,4,11,10],"texture":"#m"}}},
+   {"from":[5,15,5],"to":[11,16,11],"faces":{"up":{"texture":"#w"},"north":{"texture":"#w"},"south":{"texture":"#w"},"east":{"texture":"#w"},"west":{"texture":"#w"}}}
+  ],
+  "display":{"fixed":{"scale":[1,1,1]},"gui":{"rotation":[25,215,0],"translation":[0,-1,0],"scale":[0.7,0.7,0.7]},"ground":{"scale":[0.5,0.5,0.5]},"thirdperson_righthand":{"rotation":[0,90,0],"translation":[0,1,0],"scale":[0.4,0.4,0.4]},"firstperson_righthand":{"rotation":[0,45,0],"scale":[0.45,0.45,0.45]}}}

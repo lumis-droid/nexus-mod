@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EEE",
+    "ESE",
+    "EEE"
+  ],
+  "key": {
+    "E": { "item": "nexus:essence_purifiante" },
+    "S": { "item": "nexus:serum_purification" }
+  },
+  "result": { "item": "nexus:serum_majeur" }
+}

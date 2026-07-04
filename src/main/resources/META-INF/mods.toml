@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="nexus"
+version="1.0.0"
+displayName="Nexus"
+description='''
+Ajoute L'Astreon, l'artefact central de l'intrigue du SMP.
+'''
+authors="Lumis1"
+
+[[dependencies.nexus]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.nexus]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.nexus]]
+    modId="curios"
+    mandatory=true
+    versionRange="[5.0,)"
+    ordering="NONE"
+    side="BOTH"

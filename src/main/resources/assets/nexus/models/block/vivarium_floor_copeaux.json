@@ -1,0 +1,8 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:translucent",
+  "textures": { "t": "nexus:block/vivarium_copeaux", "d": "minecraft:block/dirt", "particle": "nexus:block/vivarium_copeaux" },
+  "elements": [
+    { "from": [0,0,0], "to": [16,2,16], "faces": { "up": {"texture":"#t"}, "down": {"texture":"#d","cullface":"down"}, "north":{"texture":"#d","cullface":"north"},"south":{"texture":"#d","cullface":"south"},"east":{"texture":"#d","cullface":"east"},"west":{"texture":"#d","cullface":"west"} } }
+  ]
+}

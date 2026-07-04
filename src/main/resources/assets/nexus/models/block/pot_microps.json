@@ -1,0 +1,13 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:translucent",
+  "textures": { "g": "nexus:block/pot_glass", "c": "nexus:block/pot_cork", "particle": "nexus:block/pot_glass" },
+  "elements": [
+    { "from": [3,0,3], "to": [13,1,13], "faces": { "down":{"texture":"#g","cullface":"down"},"up":{"texture":"#g"},"north":{"texture":"#g"},"south":{"texture":"#g"},"east":{"texture":"#g"},"west":{"texture":"#g"} } },
+    { "from": [3,1,3], "to": [13,12,4], "faces": { "north":{"texture":"#g"},"south":{"texture":"#g"},"up":{"texture":"#g"},"down":{"texture":"#g"},"east":{"texture":"#g"},"west":{"texture":"#g"} } },
+    { "from": [3,1,12], "to": [13,12,13], "faces": { "north":{"texture":"#g"},"south":{"texture":"#g"},"up":{"texture":"#g"},"down":{"texture":"#g"},"east":{"texture":"#g"},"west":{"texture":"#g"} } },
+    { "from": [3,1,4], "to": [4,12,12], "faces": { "north":{"texture":"#g"},"south":{"texture":"#g"},"up":{"texture":"#g"},"down":{"texture":"#g"},"east":{"texture":"#g"},"west":{"texture":"#g"} } },
+    { "from": [12,1,4], "to": [13,12,12], "faces": { "north":{"texture":"#g"},"south":{"texture":"#g"},"up":{"texture":"#g"},"down":{"texture":"#g"},"east":{"texture":"#g"},"west":{"texture":"#g"} } },
+    { "from": [4,12,4], "to": [12,14,12], "faces": { "north":{"texture":"#c"},"south":{"texture":"#c"},"east":{"texture":"#c"},"west":{"texture":"#c"},"up":{"texture":"#c"},"down":{"texture":"#c"} } }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Carnet du vieil Eldran",
+  "landing_text": "Assieds-toi donc, gamin... approche un peu. J'ai bien deux-trois choses dans la caboche. M'demande pas si tout est vrai, remarque - à mon âge on mélange les souvenirs et les rêves. Mais on raconte des choses, au village. Alors je les note. Au cas où.",
+  "icon": "minecraft:written_book",
+  "version": "1",
+  "show_progress": false,
+  "use_resource_pack": true
+}

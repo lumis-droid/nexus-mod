@@ -1,0 +1,14 @@
+{
+  "name": "Le dernier mot",
+  "category": "nexus:labo",
+  "icon": "minecraft:soul_lantern",
+  "sortnum": 2,
+  "secret": true,
+  "advancement": "nexus:verite",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La fracture exige un $(l)équilibre$() : pour ramener un être, un autre doit prendre sa place.$(br2)$(o)Ce fut mon erreur.$()"
+    }
+  ]
+}

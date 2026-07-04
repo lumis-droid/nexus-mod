@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "GEG",
+    "PLP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:oak_planks"
+    },
+    "G": {
+      "item": "nexus:gelee_microp"
+    },
+    "E": {
+      "item": "nexus:eclat_prismatique"
+    },
+    "L": {
+      "item": "minecraft:lantern"
+    }
+  },
+  "result": {
+    "item": "nexus:incubateur",
+    "count": 1
+  }
+}

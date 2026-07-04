@@ -1,0 +1,52 @@
+{
+  "credit": "Pièce Nexus 3D",
+  "textures": {
+    "particle": "nexus:item/piece",
+    "face": "nexus:item/piece",
+    "edge": "nexus:item/piece_edge"
+  },
+  "elements": [
+    {
+      "name": "corps vertical",
+      "from": [4, 7.3, 2], "to": [12, 8.7, 14],
+      "faces": {
+        "up":    { "uv": [4, 2, 12, 14], "texture": "#face" },
+        "down":  { "uv": [4, 2, 12, 14], "texture": "#face" },
+        "north": { "uv": [4, 5, 12, 11], "texture": "#edge" },
+        "south": { "uv": [4, 5, 12, 11], "texture": "#edge" }
+      }
+    },
+    {
+      "name": "corps horizontal",
+      "from": [2, 7.25, 4], "to": [14, 8.75, 12],
+      "faces": {
+        "up":    { "uv": [2, 4, 14, 12], "texture": "#face" },
+        "down":  { "uv": [2, 4, 14, 12], "texture": "#face" },
+        "east":  { "uv": [4, 5, 12, 11], "texture": "#edge" },
+        "west":  { "uv": [4, 5, 12, 11], "texture": "#edge" }
+      }
+    },
+    {
+      "name": "coins",
+      "from": [3, 7.28, 3], "to": [13, 8.72, 13],
+      "faces": {
+        "up":    { "uv": [3, 3, 13, 13], "texture": "#face" },
+        "down":  { "uv": [3, 3, 13, 13], "texture": "#face" },
+        "north": { "uv": [3, 5, 13, 11], "texture": "#edge" },
+        "south": { "uv": [3, 5, 13, 11], "texture": "#edge" },
+        "east":  { "uv": [3, 5, 13, 11], "texture": "#edge" },
+        "west":  { "uv": [3, 5, 13, 11], "texture": "#edge" }
+      }
+    }
+  ],
+  "display": {
+    "gui": { "rotation": [90, 0, 0], "translation": [0, 0, 0], "scale": [1.02, 1.02, 1.02] },
+    "fixed": { "rotation": [90, 0, 0], "scale": [1.0, 1.0, 1.0] },
+    "ground": { "translation": [0, 2, 0], "scale": [0.55, 0.55, 0.55] },
+    "firstperson_righthand": { "rotation": [70, 45, 0], "translation": [0, 3, 0], "scale": [0.65, 0.65, 0.65] },
+    "firstperson_lefthand": { "rotation": [70, -45, 0], "translation": [0, 3, 0], "scale": [0.65, 0.65, 0.65] },
+    "thirdperson_righthand": { "rotation": [75, 0, 0], "translation": [0, 3, 1], "scale": [0.55, 0.55, 0.55] },
+    "thirdperson_lefthand": { "rotation": [75, 0, 0], "translation": [0, 3, 1], "scale": [0.55, 0.55, 0.55] },
+    "head": { "rotation": [0, 0, 0], "translation": [0, 12, 0], "scale": [0.8, 0.8, 0.8] }
+  }
+}

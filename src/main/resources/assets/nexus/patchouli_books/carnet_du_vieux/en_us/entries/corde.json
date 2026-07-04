@@ -1,0 +1,17 @@
+{
+  "name": "La corde",
+  "icon": "minecraft:lead",
+  "category": "nexus:babioles",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Attachés ensemble",
+      "text": "Y a cette corde, tu vois. On peut s'attacher l'un à l'autre avec. Deux compagnons reliés, comme des alpinistes.$(br2)Si l'un s'éloigne trop, hop, ça tire sur l'autre. Pratique pour pas se perdre... ou pour pas laisser un copain tomber dans le vide."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Et le plus malin : si tu t'accroupis, tu deviens lourd comme un boeuf. Tu peux retenir l'autre, le hisser, l'empêcher de glisser.$(br2)Ça marche aussi sur les bêtes, qu'on m'a dit. Pour ramener une vache récalcitrante, y a pas mieux."
+    }
+  ]
+}

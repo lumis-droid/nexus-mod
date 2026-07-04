@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "niveau=0": {
+      "model": "nexus:block/reservoir_lave_0"
+    },
+    "niveau=1": {
+      "model": "nexus:block/reservoir_lave_1"
+    },
+    "niveau=2": {
+      "model": "nexus:block/reservoir_lave_2"
+    },
+    "niveau=3": {
+      "model": "nexus:block/reservoir_lave_3"
+    },
+    "niveau=4": {
+      "model": "nexus:block/reservoir_lave_4"
+    }
+  }
+}

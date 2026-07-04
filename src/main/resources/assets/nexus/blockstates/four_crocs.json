@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": { "model": "nexus:block/four_crocs" },
+    "lit=true":  { "model": "nexus:block/four_crocs_lit" }
+  }
+}

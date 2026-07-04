@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:string" },
+    { "item": "nexus:piece_gluante" }
+  ],
+  "result": { "item": "nexus:medaillon_microps" }
+}

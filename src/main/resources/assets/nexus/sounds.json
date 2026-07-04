@@ -1,0 +1,8 @@
+{
+  "music.kaelen_fight": {
+    "category": "record",
+    "sounds": [
+      { "name": "nexus:music/kaelen_fight", "stream": true }
+    ]
+  }
+}

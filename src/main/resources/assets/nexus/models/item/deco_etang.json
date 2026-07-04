@@ -1,0 +1,1 @@
+{ "parent":"block/block","textures":{"t":"minecraft:block/blue_ice","particle":"minecraft:block/blue_ice"},"elements":[{"from":[1,0,1],"to":[15,2,15],"faces":{"up":{"texture":"#t"},"down":{"texture":"#t"},"north":{"texture":"#t"},"south":{"texture":"#t"},"east":{"texture":"#t"},"west":{"texture":"#t"}}}]}

@@ -1,0 +1,22 @@
+{
+  "name": "Retrouver les copains",
+  "icon": "minecraft:compass",
+  "category": "nexus:souvenirs",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Aller chez un ami",
+      "text": "Si tu veux rejoindre quelqu'un, faut d'abord lui demander poliment. $(l)/tpa <son nom>$(/l). Ça lui envoie comme... un petit signal. Une cloche dans la tête, j'imagine."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Le faire venir à toi",
+      "text": "Et si c'est toi qui veux qu'il vienne ? Alors c'est $(l)/tpahere <son nom>$(/l).$(br2)Dans les deux cas, l'autre doit accepter en disant $(l)/tpaccept$(/l). S'il veut pas, $(l)/tpdeny$(/l), et tant pis pour toi."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La demande tient une minute, pas plus. Passé ce délai, faut recommencer.$(br2)Et comme pour le reste : celui qui voyage doit rester sage trois secondes, et ça use la même réserve de magie. Patience, toujours la patience..."
+    }
+  ]
+}

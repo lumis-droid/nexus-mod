@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "filled=false": {
+      "model": "nexus:block/stabilisateur"
+    },
+    "filled=true": {
+      "model": "nexus:block/stabilisateur_filled"
+    }
+  }
+}

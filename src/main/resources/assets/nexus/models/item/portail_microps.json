@@ -1,0 +1,91 @@
+{
+  "texture_size": [16, 16],
+  "textures": {
+    "roche": "nexus:block/portail_roche",
+    "voile": "nexus:block/portail_voile",
+    "particle": "nexus:block/portail_roche"
+  },
+  "elements": [
+    {
+      "name": "socle",
+      "from": [1, 0, 6],
+      "to": [15, 2, 10],
+      "faces": {
+        "north": { "uv": [1, 14, 15, 16], "texture": "#roche" },
+        "south": { "uv": [1, 14, 15, 16], "texture": "#roche" },
+        "east": { "uv": [6, 14, 10, 16], "texture": "#roche" },
+        "west": { "uv": [6, 14, 10, 16], "texture": "#roche" },
+        "up": { "uv": [1, 6, 15, 10], "texture": "#roche" },
+        "down": { "uv": [1, 6, 15, 10], "texture": "#roche" }
+      }
+    },
+    {
+      "name": "pilier_gauche",
+      "from": [1, 2, 6.5],
+      "to": [4, 13, 9.5],
+      "faces": {
+        "north": { "uv": [0, 2, 3, 13], "texture": "#roche" },
+        "south": { "uv": [0, 2, 3, 13], "texture": "#roche" },
+        "east": { "uv": [3, 2, 6, 13], "texture": "#roche" },
+        "west": { "uv": [3, 2, 6, 13], "texture": "#roche" },
+        "up": { "uv": [1, 6, 4, 9], "texture": "#roche" }
+      }
+    },
+    {
+      "name": "pilier_droit",
+      "from": [12, 2, 6.5],
+      "to": [15, 13, 9.5],
+      "faces": {
+        "north": { "uv": [13, 2, 16, 13], "texture": "#roche" },
+        "south": { "uv": [13, 2, 16, 13], "texture": "#roche" },
+        "east": { "uv": [3, 2, 6, 13], "texture": "#roche" },
+        "west": { "uv": [3, 2, 6, 13], "texture": "#roche" },
+        "up": { "uv": [12, 6, 15, 9], "texture": "#roche" }
+      }
+    },
+    {
+      "name": "linteau",
+      "from": [0, 13, 6],
+      "to": [16, 16, 10],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 3], "texture": "#roche" },
+        "south": { "uv": [0, 0, 16, 3], "texture": "#roche" },
+        "east": { "uv": [6, 0, 10, 3], "texture": "#roche" },
+        "west": { "uv": [6, 0, 10, 3], "texture": "#roche" },
+        "up": { "uv": [0, 6, 16, 10], "texture": "#roche" },
+        "down": { "uv": [0, 6, 16, 10], "texture": "#roche" }
+      }
+    },
+    {
+      "name": "voile",
+      "from": [4, 2, 7.9],
+      "to": [12, 13, 8.1],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#voile" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#voile" }
+      }
+    }
+  ],
+  "display": {
+    "fixed": {
+      "scale": [1, 1, 1]
+    },
+    "gui": {
+      "rotation": [20, 215, 0],
+      "translation": [0, -1.5, 0],
+      "scale": [0.85, 0.85, 0.85]
+    },
+    "ground": {
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "thirdperson_righthand": {
+      "rotation": [0, 90, 0],
+      "translation": [0, 1, 0],
+      "scale": [0.4, 0.4, 0.4]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 45, 0],
+      "scale": [0.45, 0.45, 0.45]
+    }
+  }
+}

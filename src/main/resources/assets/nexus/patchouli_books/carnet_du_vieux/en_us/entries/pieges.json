@@ -1,0 +1,22 @@
+{
+  "name": "Les donjons et leurs pièges",
+  "icon": "minecraft:tripwire_hook",
+  "category": "nexus:babioles",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Sous la terre",
+      "text": "On dit qu'avec une certaine clé, on peut ouvrir des donjons. Des vrais. Plusieurs étages, des salles, un gardien tout au fond.$(br2)J'y suis jamais descendu. J'ai plus l'âge. Mais j'ai recueilli les histoires de ceux qui en sont remontés... et de ceux qui en sont pas remontés."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Méfie-toi des murs",
+      "text": "Le pire, c'est les pièges. Y a des blocs déguisés en simples briques qui... appellent des monstres quand tu passes trop près.$(br2)On les voit pas. Sauf - et écoute bien - si tu tiens le bon outil de détection en main. Là, ils se révèlent, comme rougis de honte."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Alors avance doucement, gamin. Regarde le sol, les murs, ton instinct. Et si t'entends un grognement derrière une paroi... c'est trop tard. Cours."
+    }
+  ]
+}

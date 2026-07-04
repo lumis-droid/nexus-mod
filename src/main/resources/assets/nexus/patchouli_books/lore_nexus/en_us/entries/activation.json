@@ -1,0 +1,12 @@
+{
+  "name": "Le Nexus s'est activé",
+  "category": "nexus:observation",
+  "icon": "nexus:nyxite",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il s'est ouvert. $(l)De lui-même.$()$(br2)Je l'appelle le $(l)Nexus$() : le point où tous les mondes se touchent. Il est éveillé, maintenant.$(br2)Et il $(o)attire$() — les objets glissent vers lui, la lumière se courbe. Je sens une traction dans ma poitrine."
+    }
+  ]
+}

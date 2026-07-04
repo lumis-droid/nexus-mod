@@ -1,0 +1,16 @@
+{
+  "name": "L'assistant",
+  "category": "nexus:labo",
+  "icon": "minecraft:writable_book",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kaelen. Mon assistant depuis neuf ans. Le plus dévoué des hommes.$(br2)C'est lui qui a insisté pour rester quand les autres ont fui. Lui qui notait chaque pulsation de l'$(astreon), nuit après nuit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il touche la fracture sans crainte. Il dit qu'elle le $(o)connaît$().$(br2)Je commence à croire qu'il a raison. Et cela me terrifie plus que tout le reste.$(br2)$(o)La corruption ne l'a pas mordu. Elle l'a reconnu.$()"
+    }
+  ]
+}

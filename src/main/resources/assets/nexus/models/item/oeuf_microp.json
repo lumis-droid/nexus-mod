@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nexus:item/oeuf_microp",
+    "layer1": "nexus:item/oeuf_microp_spots"
+  }
+}

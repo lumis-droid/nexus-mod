@@ -1,0 +1,20 @@
+{
+  "name": "Le remède",
+  "category": "nexus:labo",
+  "icon": "minecraft:honey_bottle",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)$(6)Le remède existe.$()$(br2)Non pas pour guérir un corps — pour $(l)éteindre$() ce qui le ronge. Je l'ai chiffré dans ces pages. Personne ne doit le lire à voix haute avant d'être prêt."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Car le remède est aussi une clé. Prononcé au mauvais moment, il n'éteint pas la corruption.$(br)$(o)Il la réveille.$()$(br2)Si Kaelen te réclame ce journal... réfléchis à ce que tu tiens vraiment entre les mains."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Les quatre artefacts sont la seule vraie serrure :$(br)$(6)Aurore$() où l'or rencontre l'aube.$(br)$(5)Abysse$() où l'eau oublie la lumière.$(br)$(b)Glacier$() où le monde retient son souffle.$(br)$(2)Sylve$() au cœur du bois qui marche.$(br2)$(o)— E. V.$()"
+    }
+  ]
+}

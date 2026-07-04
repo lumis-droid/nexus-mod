@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "etape=0": {
+      "model": "nexus:block/porte_motif_0"
+    },
+    "etape=1": {
+      "model": "nexus:block/porte_motif_1"
+    },
+    "etape=2": {
+      "model": "nexus:block/porte_motif_2"
+    },
+    "etape=3": {
+      "model": "nexus:block/porte_motif_3"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "loaded=false,packing=false": { "model": "nexus:block/emballeur_microps" },
+    "loaded=true,packing=false":  { "model": "nexus:block/emballeur_microps_loaded" },
+    "loaded=false,packing=true":  { "model": "nexus:block/emballeur_microps_packing" },
+    "loaded=true,packing=true":   { "model": "nexus:block/emballeur_microps_packing" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "L'autel de pierre",
+  "icon": "minecraft:enchanting_table",
+  "category": "nexus:artefacts",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Un autel ancien",
+      "text": "Il existe un autel, quelque part. Vieux comme le monde. On dit que si tu y présentes l'Astréon... il se passe quelque chose.$(br2)Un éclair. Un grondement. Et puis une sorte de... bénédiction, qui touche tout le monde aux alentours."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "De la force dans les bras, de la vigueur dans le sang, une peau plus dure. Le temps d'un instant, on se sent invincible.$(br2)Mais l'autel, il est fatigué. Faut le laisser souffler un long moment avant qu'il recommence. Tout a un prix, je te dis."
+    }
+  ]
+}

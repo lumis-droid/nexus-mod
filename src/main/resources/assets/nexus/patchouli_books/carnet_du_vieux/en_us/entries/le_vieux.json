@@ -1,0 +1,17 @@
+{
+  "name": "Qui je suis ? Bonne question...",
+  "icon": "minecraft:clock",
+  "category": "nexus:souvenirs",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Le vieil Eldran",
+      "text": "On m'appelle Eldran. Ou le vieux. Ou « eh, toi ». J'sais plus trop. Ça fait si longtemps que je traîne par ici que même les pierres me disent bonjour.$(br2)J'ai pas de pouvoir, moi. Pas de magie. Juste une mémoire... disons, capricieuse. Mais j'ai vu des choses. Beaucoup de choses."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ce carnet, c'est tout ce que j'ai réussi à retenir. Y a sûrement des bêtises dedans. Si un jour tu trouves que je me suis trompé... ben, tu seras plus malin que moi.$(br2)Allez. Tourne les pages. Et fais pas trop attention aux taches de café."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Le rituel",
+  "category": "nexus:labo",
+  "icon": "minecraft:nether_star",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dresse le Totem : l'$(astreon) au pilier central, quatre artefacts d'ancrage tout autour.$(br2)Réunis-les, et le rituel s'éveille. Prépare-toi — ce qui s'ouvre ne se referme pas sans combat."
+    }
+  ]
+}

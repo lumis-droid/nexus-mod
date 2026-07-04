@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DGD",
+    "GHG",
+    " G "
+  ],
+  "key": {
+    "D": {
+      "item": "nexus:poussiere_etoile"
+    },
+    "G": {
+      "item": "nexus:gelee_microp"
+    },
+    "H": {
+      "item": "minecraft:heart_of_the_sea"
+    }
+  },
+  "result": {
+    "item": "nexus:borne_fertilite",
+    "count": 1
+  }
+}

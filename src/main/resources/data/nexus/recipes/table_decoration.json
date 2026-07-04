@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "DDD", "PPP", "P P" ],
+  "key": { "D": { "tag": "forge:dyes" }, "P": { "tag": "minecraft:planks" } },
+  "result": { "item": "nexus:table_decoration" }
+}

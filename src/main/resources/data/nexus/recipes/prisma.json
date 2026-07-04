@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AGA",
+    "GNG",
+    "AGA"
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "G": { "item": "minecraft:glass" },
+    "N": { "item": "nexus:nyxite" }
+  },
+  "result": { "item": "nexus:prisma", "count": 1 }
+}

@@ -1,0 +1,10 @@
+{ "parent":"block/block",
+  "textures":{"m":"nexus:block/borne_fertilite","particle":"nexus:block/borne_fertilite"},
+  "elements":[
+   {"from":[3,0,3],"to":[13,2,13],"faces":{"up":{"uv":[3,13,13,15],"texture":"#m"},"north":{"uv":[3,13,13,15],"texture":"#m"},"south":{"uv":[3,13,13,15],"texture":"#m"},"east":{"uv":[3,13,13,15],"texture":"#m"},"west":{"uv":[3,13,13,15],"texture":"#m"}}},
+   {"from":[5,2,5],"to":[11,10,11],"faces":{"north":{"uv":[4,2,12,10],"texture":"#m"},"south":{"uv":[4,2,12,10],"texture":"#m"},"east":{"uv":[4,2,12,10],"texture":"#m"},"west":{"uv":[4,2,12,10],"texture":"#m"},"up":{"uv":[4,2,12,10],"texture":"#m"}}},
+   {"from":[5.5,10,7],"to":[8,13,9],"faces":{"up":{"uv":[6,4,8,6],"texture":"#m"},"north":{"uv":[6,4,8,7],"texture":"#m"},"south":{"uv":[6,4,8,7],"texture":"#m"},"east":{"uv":[6,4,8,7],"texture":"#m"},"west":{"uv":[6,4,8,7],"texture":"#m"}}},
+   {"from":[8,10,7],"to":[10.5,13,9],"faces":{"up":{"uv":[8,4,10,6],"texture":"#m"},"north":{"uv":[8,4,10,7],"texture":"#m"},"south":{"uv":[8,4,10,7],"texture":"#m"},"east":{"uv":[8,4,10,7],"texture":"#m"},"west":{"uv":[8,4,10,7],"texture":"#m"}}},
+   {"from":[6.5,12,7],"to":[9.5,14.5,9],"faces":{"up":{"uv":[7,4,9,6],"texture":"#m"},"north":{"uv":[7,4,9,6],"texture":"#m"},"south":{"uv":[7,4,9,6],"texture":"#m"},"east":{"uv":[7,4,9,6],"texture":"#m"},"west":{"uv":[7,4,9,6],"texture":"#m"}}}
+  ],
+  "display":{"fixed":{"scale":[1,1,1]},"gui":{"rotation":[25,215,0],"translation":[0,-1,0],"scale":[0.75,0.75,0.75]},"ground":{"scale":[0.5,0.5,0.5]},"thirdperson_righthand":{"rotation":[0,90,0],"translation":[0,1,0],"scale":[0.4,0.4,0.4]},"firstperson_righthand":{"rotation":[0,45,0],"scale":[0.45,0.45,0.45]}}}

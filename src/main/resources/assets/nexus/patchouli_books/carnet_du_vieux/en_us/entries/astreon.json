@@ -1,0 +1,17 @@
+{
+  "name": "L'Astréon",
+  "icon": "nexus:astreon",
+  "category": "nexus:artefacts",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "La chose dorée",
+      "text": "Y a un objet... l'Astréon, qu'on l'appelle. Doré, brillant, vivant presque. La première fois que je l'ai vu, j'ai cru que mes yeux me jouaient un tour.$(br2)On raconte que c'est le coeur de toute cette histoire. Le pourquoi du comment. Mais ça, c'est au-dessus de ma vieille tête."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "J'sais pas d'où il vient. J'sais pas ce qu'il veut. Je sais juste que ceux qui le cherchent... ils changent. Dans le regard.$(br2)Si un jour t'en tiens un entre les mains, fais attention, gamin. Les belles choses, c'est souvent les plus dangereuses."
+    }
+  ]
+}

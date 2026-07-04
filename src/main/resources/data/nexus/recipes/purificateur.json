@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "EGE",
+    "GBG",
+    "EGE"
+  ],
+  "key": {
+    "E": { "item": "minecraft:ender_pearl" },
+    "G": { "item": "minecraft:glowstone_dust" },
+    "B": { "item": "nexus:corruption_bouteille" }
+  },
+  "result": { "item": "nexus:purificateur" }
+}

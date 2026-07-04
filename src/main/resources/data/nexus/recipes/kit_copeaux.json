@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:oak_planks" }, { "item": "minecraft:oak_planks" },
+    { "item": "minecraft:string" },
+    { "item": "nexus:gelee_microp" }
+  ],
+  "result": { "item": "nexus:kit_copeaux", "count": 2 }
+}

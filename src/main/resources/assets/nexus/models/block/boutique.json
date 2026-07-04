@@ -1,0 +1,671 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "nexus:block/boutique_bois",
+  "bois": "nexus:block/boutique_bois",
+  "front": "nexus:block/boutique_front",
+  "auvent": "nexus:block/boutique_auvent",
+  "props": "nexus:block/boutique_props"
+ },
+ "elements": [
+  {
+   "__comment": "comptoir (face avant d\u00e9cor\u00e9e)",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    9,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#front",
+     "uv": [
+      0,
+      7,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      7,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      7,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      7,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "plateau du comptoir (d\u00e9borde)",
+   "from": [
+    -1,
+    9,
+    -1
+   ],
+   "to": [
+    17,
+    11,
+    17
+   ],
+   "faces": {
+    "up": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ]
+    },
+    "south": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ]
+    },
+    "east": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ]
+    },
+    "west": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "poteaux arri\u00e8re",
+   "from": [
+    1,
+    11,
+    13
+   ],
+   "to": [
+    3,
+    23,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      2,
+      2,
+      14
+     ]
+    },
+    "south": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      2,
+      2,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      2,
+      2,
+      14
+     ]
+    },
+    "west": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      2,
+      2,
+      14
+     ]
+    },
+    "up": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      0,
+      2,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    13,
+    11,
+    13
+   ],
+   "to": [
+    15,
+    23,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#bois",
+     "uv": [
+      4,
+      2,
+      6,
+      14
+     ]
+    },
+    "south": {
+     "texture": "#bois",
+     "uv": [
+      4,
+      2,
+      6,
+      14
+     ]
+    },
+    "east": {
+     "texture": "#bois",
+     "uv": [
+      4,
+      2,
+      6,
+      14
+     ]
+    },
+    "west": {
+     "texture": "#bois",
+     "uv": [
+      4,
+      2,
+      6,
+      14
+     ]
+    },
+    "up": {
+     "texture": "#bois",
+     "uv": [
+      0,
+      0,
+      2,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "auvent ray\u00e9 : pan arri\u00e8re haut",
+   "from": [
+    -1,
+    22,
+    7
+   ],
+   "to": [
+    17,
+    24,
+    17
+   ],
+   "faces": {
+    "up": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      0,
+      16,
+      10
+     ]
+    },
+    "down": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      0,
+      16,
+      10
+     ]
+    },
+    "north": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      10,
+      16,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      10,
+      16,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      10,
+      10,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      10,
+      10,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "auvent : pan avant plus bas",
+   "from": [
+    -1,
+    20,
+    -2
+   ],
+   "to": [
+    17,
+    22,
+    7
+   ],
+   "faces": {
+    "up": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      0,
+      16,
+      9
+     ]
+    },
+    "down": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      0,
+      16,
+      9
+     ]
+    },
+    "north": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      10,
+      16,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      10,
+      9,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      10,
+      9,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "lambrequin (frise \u00e0 festons sous l'avant de l'auvent)",
+   "from": [
+    -1,
+    17.5,
+    -2
+   ],
+   "to": [
+    17,
+    20,
+    -1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      12,
+      16,
+      15
+     ]
+    },
+    "south": {
+     "texture": "#auvent",
+     "uv": [
+      0,
+      12,
+      16,
+      15
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "enseigne suspendue : \u2726 NEXUS",
+   "from": [
+    4,
+    13.5,
+    -1.5
+   ],
+   "to": [
+    12,
+    17.5,
+    -0.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#props",
+     "uv": [
+      0,
+      9,
+      8,
+      13
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      0,
+      9,
+      8,
+      13
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      0,
+      9,
+      1,
+      13
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      0,
+      9,
+      1,
+      13
+     ]
+    },
+    "up": {
+     "texture": "#props",
+     "uv": [
+      0,
+      9,
+      8,
+      10
+     ]
+    },
+    "down": {
+     "texture": "#props",
+     "uv": [
+      0,
+      9,
+      8,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "caisse de marchandises sur le comptoir",
+   "from": [
+    2,
+    11,
+    4
+   ],
+   "to": [
+    7,
+    15,
+    9
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      6,
+      0,
+      11,
+      5
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      0,
+      0,
+      5,
+      4
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      0,
+      0,
+      5,
+      4
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      0,
+      0,
+      5,
+      4
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      0,
+      0,
+      5,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "bocal de gel\u00e9es",
+   "from": [
+    10,
+    11,
+    5
+   ],
+   "to": [
+    13,
+    15,
+    8
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      15,
+      3
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      15,
+      4
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      15,
+      4
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      15,
+      4
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      12,
+      0,
+      15,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "__comment": "petite pile de pi\u00e8ces gluantes",
+   "from": [
+    10.5,
+    11,
+    10.5
+   ],
+   "to": [
+    12.5,
+    12,
+    12.5
+   ],
+   "faces": {
+    "up": {
+     "texture": "#props",
+     "uv": [
+      0,
+      6,
+      2,
+      8
+     ]
+    },
+    "north": {
+     "texture": "#props",
+     "uv": [
+      0,
+      6,
+      2,
+      7
+     ]
+    },
+    "south": {
+     "texture": "#props",
+     "uv": [
+      0,
+      6,
+      2,
+      7
+     ]
+    },
+    "east": {
+     "texture": "#props",
+     "uv": [
+      0,
+      6,
+      2,
+      7
+     ]
+    },
+    "west": {
+     "texture": "#props",
+     "uv": [
+      0,
+      6,
+      2,
+      7
+     ]
+    }
+   }
+  }
+ ]
+}

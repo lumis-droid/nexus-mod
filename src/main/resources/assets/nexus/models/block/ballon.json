@@ -1,0 +1,9 @@
+{
+  "parent": "block/block",
+  "textures": { "b": "nexus:block/ballon", "particle": "nexus:block/ballon" },
+  "elements": [
+    { "from": [4,0,4], "to": [12,8,12], "faces": {
+      "north":{"texture":"#b"},"south":{"texture":"#b"},"east":{"texture":"#b"},"west":{"texture":"#b"},
+      "up":{"texture":"#b"},"down":{"texture":"#b","cullface":"down"} } }
+  ]
+}

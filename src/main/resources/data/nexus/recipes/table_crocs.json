@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "HH", "PP", "PP" ],
+  "key": { "H": { "item": "nexus:herbe_crocs" }, "P": { "tag": "minecraft:planks" } },
+  "result": { "item": "nexus:table_crocs" }
+}

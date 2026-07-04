@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "SmS",
+    "PPP"
+  ],
+  "key": {
+    "G": {
+      "item": "nexus:gelee_microp"
+    },
+    "S": {
+      "item": "nexus:spore_lumineuse"
+    },
+    "m": {
+      "item": "nexus:gamelle"
+    },
+    "P": {
+      "item": "minecraft:oak_planks"
+    }
+  },
+  "result": {
+    "item": "nexus:distributeur_crocs",
+    "count": 1
+  }
+}

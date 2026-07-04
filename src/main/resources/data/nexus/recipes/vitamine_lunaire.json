@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "nexus:nectar_lunaire" },
+    { "item": "nexus:gelee_microp" },
+    { "item": "minecraft:glass_bottle" }
+  ],
+  "result": { "item": "nexus:vitamine_lunaire", "count": 2 }
+}

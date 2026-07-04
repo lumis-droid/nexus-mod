@@ -1,0 +1,33 @@
+{
+  "name": "Le rituel du Prisma",
+  "icon": "nexus:prisma",
+  "category": "nexus:prisma",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Le cristal voyageur",
+      "text": "Le Prisma. Un cristal aux mille couleurs. On dit qu'il peut retrouver n'importe quel lieu connu, même oublié. Mon grand-père l'utilisait. Moi, j'ai jamais bien su m'y prendre... mais voilà ce dont je me souviens."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "1. Le support",
+      "text": "Faut d'abord un socle - un Stand - et poser le Prisma dessus. Juste à côté, un chaudron rempli d'eau. C'est l'autel du pauvre, en quelque sorte."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "2. Nommer le lieu",
+      "text": "Ensuite, prends un papier, écris dessus le nom d'un lieu connu, et jette-le dans le chaudron.$(br2)Là, le Prisma... s'éveille. Il se consume - oui, il disparaît, faut en avoir un par voyage - et il crache un petit grimoire."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3. Les offrandes",
+      "text": "Ce grimoire, il liste ce que le cristal réclame. Des ingrédients précis. Jette-les dans le chaudron, un par un, comme il est écrit."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "4. La récompense",
+      "text": "Quand le chaudron a tout reçu... une boussole apparaît. Pas une boussole ordinaire : celle-là pointe droit vers le lieu que t'avais nommé.$(br2)Enfin, si ma mémoire dit vrai. Ce qui, je l'avoue, n'est pas garanti."
+    }
+  ]
+}

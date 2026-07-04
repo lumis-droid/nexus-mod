@@ -1,0 +1,29 @@
+# Artefacts de build
+/build/
+/.gradle/
+/run/
+/runs/
+/logs/
+*.class
+bin/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+eclipse/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle local
+gradle.properties.local
+
+# Musique de boss sous licence « usage privé SMP » (Red Dress - Beyond, A. Berenguer)
+# NE PAS publier : réservée au serveur privé, absente du dépôt public.
+/src/main/resources/assets/nexus/sounds/music/kaelen_fight.ogg

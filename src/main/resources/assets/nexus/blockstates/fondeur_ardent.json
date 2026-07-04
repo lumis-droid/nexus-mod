@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "allume=false": {
+      "model": "nexus:block/fondeur_ardent"
+    },
+    "allume=true": {
+      "model": "nexus:block/fondeur_ardent_on"
+    }
+  }
+}

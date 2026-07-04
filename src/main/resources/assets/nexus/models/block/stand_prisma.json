@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "all": "nexus:block/stand_prisma",
+    "particle": "nexus:block/stand_prisma"
+  },
+  "elements": [
+    {
+      "name": "socle",
+      "from": [2, 0, 2], "to": [14, 3, 14],
+      "faces": {
+        "north": {"texture": "#all"}, "east": {"texture": "#all"},
+        "south": {"texture": "#all"}, "west": {"texture": "#all"},
+        "up": {"texture": "#all"}, "down": {"texture": "#all", "cullface": "down"}
+      }
+    },
+    {
+      "name": "colonne",
+      "from": [5, 3, 5], "to": [11, 12, 11],
+      "faces": {
+        "north": {"texture": "#all"}, "east": {"texture": "#all"},
+        "south": {"texture": "#all"}, "west": {"texture": "#all"},
+        "up": {"texture": "#all"}, "down": {"texture": "#all"}
+      }
+    },
+    {
+      "name": "plateau",
+      "from": [3, 12, 3], "to": [13, 15, 13],
+      "faces": {
+        "north": {"texture": "#all"}, "east": {"texture": "#all"},
+        "south": {"texture": "#all"}, "west": {"texture": "#all"},
+        "up": {"texture": "#all"}, "down": {"texture": "#all"}
+      }
+    }
+  ]
+}

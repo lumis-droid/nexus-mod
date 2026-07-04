@@ -1,0 +1,23 @@
+{
+  "name": "Rentrer chez soi",
+  "icon": "minecraft:white_bed",
+  "category": "nexus:souvenirs",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Le chemin du retour",
+      "text": "Quand t'es perdu au bout du monde, y a un mot à dire. $(l)/spawn$(/l). Et hop, te v'là ramené au coeur du village. Magie ? Mystère ? J'en sais rien. Ça marche, c'est l'essentiel."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ta propre maison",
+      "text": "Si t'as bâti un coin à toi, plante-toi dedans et dis $(l)/sethome$(/l). Ça... comment dire... ça 'marque' l'endroit. Après, où que tu sois, $(l)/home$(/l) te ramène pile là.$(br2)Une seule maison à la fois, attention. Faut choisir."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Le prix de la magie",
+      "text": "Mais m'écoute bien, c'est important : ces voyages-là, ça se mérite.$(br2)D'abord faut rester $(o)parfaitement immobile$(/o) le temps de trois respirations. Tu bouges d'un orteil, et pfft, tout est annulé.$(br2)Et après ? Faut attendre un bon moment - trois minutes, j'dirais - que la magie reprenne des forces. Pas moyen d'enchaîner. C'est comme ça."
+    }
+  ]
+}

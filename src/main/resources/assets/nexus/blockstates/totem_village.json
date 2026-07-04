@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "half=lower": { "model": "nexus:block/totem_village_lower" },
+    "half=upper": { "model": "nexus:block/totem_village_upper" }
+  }
+}

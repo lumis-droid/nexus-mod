@@ -1,0 +1,8 @@
+{
+ "variants": {
+  "facing=north": { "model": "nexus:block/borne_loterie" },
+  "facing=east":  { "model": "nexus:block/borne_loterie", "y": 90 },
+  "facing=south": { "model": "nexus:block/borne_loterie", "y": 180 },
+  "facing=west":  { "model": "nexus:block/borne_loterie", "y": 270 }
+ }
+}
